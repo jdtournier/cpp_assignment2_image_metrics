@@ -1,0 +1,4 @@
+Optimal Threshold Calculated: 44
+Total Cell Area: 753
+Mean Intensity: 200.157
+Variance: 171.58
