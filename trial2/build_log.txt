@@ -1,0 +1,5 @@
+config: debug
+[CC] g++ -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -g -std=c++20 -iquote . -c analysis.cpp -o analysis.o
+[CC] g++ -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -g -std=c++20 -iquote . -c image.cpp -o image.o
+[CC] g++ -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -g -std=c++20 -iquote . -c main.cpp -o main.o
+[LD] g++ -g analysis.o image.o main.o -o main
